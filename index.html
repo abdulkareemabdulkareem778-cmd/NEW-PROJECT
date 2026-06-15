@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexus Business</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0f172a;
+    --card:#1e293b;
+    --primary:#3b82f6;
+    --secondary:#8b5cf6;
+    --text:#f8fafc;
+    --muted:#94a3b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(10px);
+    background:rgba(15,23,42,0.85);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:700;
+    background:linear-gradient(90deg,#3b82f6,#8b5cf6);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#60a5fa;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:0 10%;
+    background:
+    radial-gradient(circle at top left,#3b82f655,transparent 40%),
+    radial-gradient(circle at bottom right,#8b5cf655,transparent 40%);
+}
+
+.hero-content{
+    animation:fadeUp 1s ease;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:var(--muted);
+    max-width:700px;
+    margin:auto;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:var(--card);
+    padding:30px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card p{
+    color:var(--muted);
+}
+
+.pricing{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.price-card{
+    background:var(--card);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.price-card:hover{
+    transform:scale(1.05);
+}
+
+.price{
+    font-size:3rem;
+    margin:20px 0;
+    color:#60a5fa;
+}
+
+.contact{
+    max-width:700px;
+    margin:auto;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,textarea{
+    background:var(--card);
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    color:white;
+}
+
+textarea{
+    min-height:150px;
+}
+
+button{
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+    color:white;
+    font-size:1rem;
+    background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:var(--muted);
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.nav-links{
+    display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">NEXUS</div>
+
+<div class="nav-links">
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Grow Your Business Online</h1>
+<p>
+We create stunning digital experiences that help
+companies attract customers, increase revenue,
+and build strong brands.
+</p>
+
+<a href="#contact" class="btn">Get Started</a>
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Web Design</h3>
+<p>Modern, responsive and visually appealing websites.</p>
+</div>
+
+<div class="card">
+<h3>Development</h3>
+<p>Fast, scalable and secure web applications.</p>
+</div>
+
+<div class="card">
+<h3>Digital Marketing</h3>
+<p>Reach more customers with targeted campaigns.</p>
+</div>
+
+</div>
+</section>
+
+<section id="pricing">
+<h2 class="section-title">Pricing</h2>
+
+<div class="pricing">
+
+<div class="price-card">
+<h3>Starter</h3>
+<div class="price">$99</div>
+<p>Basic website</p>
+<p>Mobile Responsive</p>
+<p>Email Support</p>
+</div>
+
+<div class="price-card">
+<h3>Business</h3>
+<div class="price">$299</div>
+<p>Professional Website</p>
+<p>SEO Optimization</p>
+<p>Priority Support</p>
+</div>
+
+<div class="price-card">
+<h3>Enterprise</h3>
+<div class="price">$799</div>
+<p>Custom Solution</p>
+<p>Advanced Features</p>
+<p>24/7 Support</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<textarea placeholder="Tell us about your project"></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+</div>
+</section>
+
+<footer>
+© 2026 Nexus Business. All Rights Reserved.
+</footer>
+
+</body>
+</html>
